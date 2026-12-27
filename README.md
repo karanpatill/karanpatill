@@ -34,22 +34,6 @@
 
 ---
 
-### Tech Stack
-
-```javascript
-const karan = {
-  languages:  ["Java", "JavaScript", "Python"],
-  frontend:   ["React", "Astro.js", "HTML5", "CSS3", "Bootstrap"],
-  backend:    ["Node.js", "Express.js", "Flask", "REST APIs"],
-  databases:  ["MongoDB", "MySQL", "Supabase"],
-  ai_ml:      ["Gemini API", "Groq", "XGBoost", "YOLOv8", "LSTM"],
-  tools:      ["n8n", "Bolt.new", "Netlify", "Vercel", "Hostinger"],
-  building:   "AI-powered SaaS products for Indian SMBs 🇮🇳"
-}
-```
-
----
-
 ### GitHub Stats
 
 <div align="center">
